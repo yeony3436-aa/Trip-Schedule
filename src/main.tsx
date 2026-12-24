@@ -507,7 +507,7 @@ function Days({ day, todayIdx, nowHm, fc }: { day: number; todayIdx: number; now
 
 /* ---------------- 운전 ---------------- */
 
-const modeIcon = { subway: <TrainFront size={14} />, walk: <Footprints size={14} />, bus: <Bus size={14} /> };
+const modeIcon = { subway: <TrainFront size={14} />, walk: <Footprints size={14} />, bus: <Bus size={14} />, taxi: <CarFront size={14} /> };
 
 function Transit() {
   const groups = [...new Set(legs.map((l) => l.day))];
@@ -849,7 +849,7 @@ function TaxGuide() {
       </ol>
 
       <div className="group">
-        <h3>DAY 3 매장별 환급 업체</h3>
+        <h3>매장별 환급 업체</h3>
         {shops.map((s) => (
           <div className="shopRow" key={s.key}>
             <b>{places[s.key].name}</b>
